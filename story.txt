@@ -1,0 +1,33 @@
+The Bug
+
+Sarah had been staring at the same lines of code for three weeks. The payment processing system worked flawlessly in testing, passed every unit test, and sailed through code review. But in production, customers complained about mysterious double charges, missing transactions, and inexplicable errors.
+
+"It's the damn system," she muttered, pulling another all-nighter. Her desk was littered with empty coffee cups and crumpled debugging notes. The fluorescent lights hummed overhead like mechanical cicadas.
+
+She'd traced every function call, logged every variable, and even rebuilt the entire environment from scratch. The code was elegant, efficient, and theoretically perfect. Yet somehow, somewhere, there was a bug that made transactions behave erratically.
+
+Her manager, David, stopped by her cubicle. "Still hunting that ghost bug?"
+
+"It's not a ghost," Sarah snapped. "There's something wrong with the system. The logic is sound, but the behavior is... unpredictable."
+
+David frowned. "Maybe you should take a break. Fresh eyes, you know?"
+
+"I don't need fresh eyes. I need to find this bug."
+
+Days blurred together. Sarah barely slept, subsisting on energy drinks and determination. She rewrote algorithms, refactored classes, and optimized database queries. Nothing worked. The system continued its inexplicable behavior.
+
+On Friday evening, as the office emptied around her, Sarah finally broke down. She put her head in her hands and whispered, "What am I missing?"
+
+That's when she noticed something odd. She pulled up the production logs again, but this time she didn't look at the code—she looked at the timestamps. Every error occurred during specific hours. Her hours. The hours when she was running manual tests, checking transactions, and "monitoring" the system.
+
+With trembling fingers, she traced through her own actions. Every time she logged into the admin panel to investigate an issue, she inadvertently triggered a cascade of database locks. Her debugging queries were interfering with live transactions. Her monitoring scripts were creating race conditions. Her "careful observation" was poisoning the very system she was trying to heal.
+
+The system wasn't broken. It never had been.
+
+She was the bug.
+
+Sarah laughed—a sound caught between hysteria and relief. All those sleepless nights, all that frustration, all those accusations hurled at perfectly innocent code. The system had been trying to tell her the truth all along through its behavior, but she'd been too convinced of her own correctness to listen.
+
+She closed her laptop, turned off the lights, and walked home under the stars. Monday morning, she would implement proper read-only monitoring tools and establish better testing protocols. But tonight, she simply marveled at the most profound debugging lesson of her career:
+
+Sometimes the most elusive bug is the one staring back at you from the mirror.
