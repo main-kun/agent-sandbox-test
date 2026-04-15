@@ -1,0 +1,1 @@
+Add a new file called POEM.md containing a short original poem (4-8 lines) about Kubernetes pods. Commit it and open a PR.
